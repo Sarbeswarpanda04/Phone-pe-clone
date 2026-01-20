@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History - PhonePe</title>
+    <link rel="stylesheet" href="history.css">
+</head>
+
+<body>
+    <!-- Help Icon -->
+    <div class="help-icon">
+        <span>?</span>
+    </div>
+    
+    <!-- Header -->
+    <header class="history-header">
+        <h1 class="history-title">History</h1>
+        <button class="statements-btn">
+            <span class="download-icon">⬇</span>
+            <span>My Statements</span>
+        </button>
+    </header>
+
+    <!-- Search Bar -->
+    <section class="search-bar-section">
+        <div class="search-bar-container">
+            <span class="search-icon">🔍</span>
+            <input type="text" class="search-input" placeholder="Search">
+            <img src="src/images/filter.png" alt="Filter" class="filter-icon">
+        </div>
+    </section>
+
+    <!-- Promotional Card -->
+    <section class="promo-section">
+        <div class="promo-card">
+            <button class="close-btn">×</button>
+            <div class="promo-content">
+                <div class="promo-text">
+                    <h3 class="promo-heading">Save upto ₹ 25,000 annually</h3>
+                    <p class="promo-description">On your spends using PhonePe HDFC Card!</p>
+                    <button class="apply-btn">Apply Now</button>
+                </div>
+                <div class="promo-image">
+                    <img src="src/images/phonepe-cards.png" alt="PhonePe HDFC Cards" class="cards-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transaction History -->
+    <section class="transactions-section">
+        <h2 class="month-heading">JANUARY</h2>
+        
+        <div class="transaction-list">
+            <div class="transaction-item">
+                <div class="transaction-icon">
+                    <img src="src/images/profile.jpg" alt="Profile" class="transaction-avatar">
+                </div>
+                <div class="transaction-details">
+                    <p class="transaction-type">Paid to</p>
+                    <h3 class="transaction-name">Luish Palei Btech Gift</h3>
+                    <div class="transaction-info">
+                        <span class="transaction-time">12 hours ago</span>
+                        <span class="transaction-source">Debited from <span class="bank-icon">🏦</span></span>
+                    </div>
+                </div>
+                <div class="transaction-amount">
+                    <span class="amount">₹40</span>
+                </div>
+            </div>
+
+            <div class="transaction-item">
+                <div class="transaction-icon">
+                    <span class="arrow-icon">↗</span>
+                </div>
+                <div class="transaction-details">
+                    <p class="transaction-type">Paid to</p>
+                    <h3 class="transaction-name">MAA GAMEI SWEETS AND S...</h3>
+                    <div class="transaction-info">
+                        <span class="transaction-time">1 day ago</span>
+                        <span class="transaction-source">Debited from <span class="bank-icon">🏦</span></span>
+                    </div>
+                </div>
+                <div class="transaction-amount">
+                    <span class="amount">₹20</span>
+                </div>
+            </div>
+
+            <div class="transaction-item">
+                <div class="transaction-icon">
+                    <span class="arrow-icon">↗</span>
+                </div>
+                <div class="transaction-details">
+                    <p class="transaction-type">Paid to</p>
+                    <h3 class="transaction-name">Sarbeswar Panda</h3>
+                    <div class="transaction-info">
+                        <span class="transaction-time">18 Jan</span>
+                        <span class="transaction-source">Debited from <span class="bank-icon">🏦</span></span>
+                    </div>
+                </div>
+                <div class="transaction-amount">
+                    <span class="amount">₹5,500</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom Navigation -->
+    <div id="bottom-navigation"></div>
+
+    <script src="history.js"></script>
+    <script>
+        // Load navigation
+        fetch('navigation.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('bottom-navigation').innerHTML = data;
+            });
+    </script>
+</body>
+
+</html>

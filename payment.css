@@ -1,0 +1,433 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+}
+
+/* Header */
+.payment-header {
+    background-color: #fff;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.back-btn,
+.help-btn {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+}
+
+.help-btn {
+    border: 2px solid #000;
+    border-radius: 50%;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.payment-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #000;
+    flex: 1;
+    text-align: center;
+}
+
+/* Merchant Section */
+.merchant-section {
+    background-color: #fff;
+    padding: 20px;
+    margin-top: 10px;
+}
+
+.merchant-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.merchant-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #5f259f 0%, #7c3aad 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.merchant-avatar {
+    font-size: 32px;
+}
+
+.merchant-details {
+    flex: 1;
+}
+
+.merchant-name {
+    font-size: 18px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 5px;
+}
+
+.upi-id {
+    font-size: 14px;
+    color: #666;
+}
+
+.verified-badge {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #00c853;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.verified-icon {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* Amount Section */
+.amount-section {
+    background-color: #fff;
+    padding: 40px 20px 30px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.amount-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.rupee-symbol {
+    font-size: 48px;
+    font-weight: 700;
+    color: #5f259f;
+}
+
+.amount-input {
+    border: none;
+    font-size: 48px;
+    font-weight: 700;
+    color: #000;
+    width: 250px;
+    text-align: left;
+    outline: none;
+}
+
+.amount-input::placeholder {
+    color: #ccc;
+}
+
+.amount-label {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.quick-amounts {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.quick-amount-btn {
+    background-color: #f5f5f5;
+    border: 1px solid #e0e0e0;
+    border-radius: 20px;
+    padding: 8px 20px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #5f259f;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.quick-amount-btn:active {
+    background-color: #e8d9f5;
+    transform: scale(0.95);
+}
+
+/* Payment Method Section */
+.payment-method-section {
+    background-color: #fff;
+    padding: 20px;
+    margin-top: 10px;
+}
+
+.section-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #666;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.payment-method-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+}
+
+.payment-method-icon {
+    font-size: 28px;
+}
+
+.payment-method-details {
+    flex: 1;
+}
+
+.payment-method-name {
+    font-size: 15px;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 3px;
+}
+
+.payment-method-type {
+    font-size: 13px;
+    color: #666;
+}
+
+.change-btn {
+    background: none;
+    border: 1px solid #5f259f;
+    border-radius: 20px;
+    padding: 6px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #5f259f;
+    cursor: pointer;
+}
+
+/* Note Section */
+.note-section {
+    background-color: #fff;
+    padding: 20px;
+    margin-top: 10px;
+}
+
+.note-input {
+    width: 100%;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 12px 15px;
+    font-size: 15px;
+    outline: none;
+}
+
+.note-input:focus {
+    border-color: #5f259f;
+}
+
+/* Pay Button */
+.pay-button-container {
+    padding: 20px;
+    background-color: #fff;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.pay-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #5f259f 0%, #7c3aad 100%);
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    padding: 16px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: transform 0.2s;
+}
+
+.pay-btn:active {
+    transform: scale(0.98);
+}
+
+.pay-btn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+.lock-icon {
+    font-size: 20px;
+}
+
+/* Success Overlay */
+.success-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    animation: fadeIn 0.3s ease;
+}
+
+.success-content {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 40px 30px;
+    text-align: center;
+    max-width: 90%;
+    width: 350px;
+    animation: slideUp 0.4s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.success-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #00c853 0%, #00e676 100%);
+    color: #fff;
+    font-size: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    animation: scaleUp 0.5s ease;
+}
+
+@keyframes scaleUp {
+    0% {
+        transform: scale(0);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.success-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 15px;
+}
+
+.success-amount {
+    font-size: 36px;
+    font-weight: 700;
+    color: #5f259f;
+    margin-bottom: 10px;
+}
+
+.success-to {
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.success-to span {
+    font-weight: 600;
+    color: #000;
+}
+
+.done-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #5f259f 0%, #7c3aad 100%);
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    .amount-input {
+        width: 200px;
+        font-size: 42px;
+    }
+
+    .rupee-symbol {
+        font-size: 42px;
+    }
+
+    .success-content {
+        padding: 30px 20px;
+        width: 320px;
+    }
+}
+
+@media (max-width: 360px) {
+    .amount-input {
+        width: 180px;
+        font-size: 38px;
+    }
+
+    .rupee-symbol {
+        font-size: 38px;
+    }
+
+    .quick-amount-btn {
+        padding: 6px 16px;
+        font-size: 14px;
+    }
+}

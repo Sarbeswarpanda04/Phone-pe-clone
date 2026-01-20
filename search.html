@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search - PhonePe</title>
+    <link rel="stylesheet" href="search.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="search-header">
+        <h1 class="search-title">Search</h1>
+        <div class="help-icon">
+            <span>?</span>
+        </div>
+    </header>
+
+    <!-- Search Bar -->
+    <section class="search-bar-section">
+        <div class="search-bar-container">
+            <span class="search-icon">🔍</span>
+            <input type="text" class="search-input" placeholder="Search for 'insurance'">
+
+
+        </div>
+    </section>
+
+    <!-- Popular Section -->
+    <section class="popular-section">
+        <h2 class="section-heading">Popular</h2>
+        <div class="popular-grid">
+            <div class="popular-item">
+                <div class="popular-icon-container">
+                    <img src="src/images/credit-score.png" alt="Credit Score" class="popular-icon-img">
+                </div>
+                <p class="popular-label">Credit Score</p>
+            </div>
+            <div class="popular-item">
+                <div class="popular-icon-container">
+                    <span class="popular-icon">📱</span>
+                </div>
+                <p class="popular-label">Mobile<br>Recharge</p>
+            </div>
+            <div class="popular-item">
+                <div class="popular-icon-container">
+                    <span class="popular-icon">💰</span>
+                </div>
+                <p class="popular-label">Loan<br>Repayment</p>
+            </div>
+            <div class="popular-item">
+                <div class="popular-icon-container">
+                    <img src="src/images/fastag.png" alt="FASTag" class="popular-icon-img">
+                </div>
+                <p class="popular-label">FASTag<br>Recharge</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- New for You Section -->
+    <section class="new-for-you-section">
+        <h2 class="section-heading">New for you</h2>
+        <div class="new-scroll">
+            <div class="new-card blue-card">
+                <div class="card-image-container">
+                    <div class="chart-illustration">
+                        <div class="chart-bars">
+                            <div class="bar bar1"></div>
+                            <div class="bar bar2"></div>
+                            <div class="bar bar3"></div>
+                        </div>
+                        <div class="arrow-up">↗</div>
+                        <div class="rupee-coin">₹</div>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Loan against MF</h3>
+                    <p class="card-description">From 10% p.a. interest</p>
+                </div>
+            </div>
+            <div class="new-card purple-card">
+                <div class="card-image-container">
+                    <div class="phone-illustration">
+                        <div class="phone-frame">
+                            <div class="phone-screen">
+                                <div class="silver-badge">SILVER</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Daily Silver saving</h3>
+                    <p class="card-description">Pure, easy to buy, right on PhonePe.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom Navigation -->
+    <div id="bottom-navigation"></div>
+
+    <script>
+        // Load navigation
+        fetch('navigation.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('bottom-navigation').innerHTML = data;
+            });
+    </script>
+</body>
+
+</html>

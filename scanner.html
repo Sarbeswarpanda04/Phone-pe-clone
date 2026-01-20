@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scan & Pay - PhonePe</title>
+    <link rel="stylesheet" href="scanner.css">
+    <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js"></script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="scanner-header">
+        <button class="back-btn">←</button>
+        <h1 class="scanner-title">Scan & Pay</h1>
+        <button class="gallery-btn">🖼️</button>
+    </header>
+
+    <!-- Scanner Container -->
+    <section class="scanner-section">
+        <div class="scanner-container">
+            <!-- Camera Video -->
+            <video id="camera-feed" class="camera-feed" autoplay playsinline></video>
+            
+            <!-- Hidden canvas for QR scanning -->
+            <canvas id="qr-canvas" style="display: none;"></canvas>
+            
+            <!-- Corner Markers -->
+            <div class="corner-marker top-left"></div>
+            <div class="corner-marker top-right"></div>
+            <div class="corner-marker bottom-left"></div>
+            <div class="corner-marker bottom-right"></div>
+            
+            <!-- Scanning Line Animation -->
+            <div class="scan-line"></div>
+            
+            <!-- Camera Error Message -->
+            <div class="camera-error" id="camera-error" style="display: none;">
+                <p>Unable to access camera</p>
+                <button class="retry-btn" id="retry-camera">Retry</button>
+            </div>
+            
+            <!-- QR Detected Overlay -->
+            <div class="qr-detected" id="qr-detected" style="display: none;">
+                <div class="checkmark">✓</div>
+                <p>QR Code Detected!</p>
+            </div>
+        </div>
+        
+        <p class="scan-instruction">Place QR code inside the frame to scan</p>
+    </section>
+
+    <!-- UPI ID Input -->
+    <section class="upi-input-section">
+        <div class="or-divider">
+            <span class="or-line"></span>
+            <span class="or-text">Or</span>
+            <span class="or-line"></span>
+        </div>
+        
+        <div class="upi-input-container">
+            <input type="text" class="upi-input" placeholder="Enter UPI ID">
+            <button class="upi-submit-btn">→</button>
+        </div>
+    </section>
+
+    <!-- Quick Actions -->
+    <section class="quick-actions-section">
+        <div class="quick-action-item">
+            <div class="quick-action-icon">💡</div>
+            <p class="quick-action-label">Flash</p>
+        </div>
+        <div class="quick-action-item">
+            <div class="quick-action-icon">🖼️</div>
+            <p class="quick-action-label">Gallery</p>
+        </div>
+    </section>
+
+    <!-- Bottom Navigation -->
+    <div id="bottom-navigation"></div>
+
+    <script src="scanner.js"></script>
+    <script>
+        // Load navigation
+        fetch('navigation.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('bottom-navigation').innerHTML = data;
+            });
+    </script>
+</body>
+
+</html>

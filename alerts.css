@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background-color: #f5f5f5;
+    padding-bottom: 80px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.alerts-header {
+    background-color: #fff;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.alerts-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #000;
+}
+
+.help-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 700;
+    color: #000;
+    cursor: pointer;
+}
+
+/* Empty State Section */
+.empty-state-section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.empty-state-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.empty-state-image {
+    margin-bottom: 30px;
+}
+
+.mailbox-image {
+    width: 280px;
+    height: auto;
+    max-width: 100%;
+}
+
+.empty-state-text {
+    font-size: 18px;
+    color: #999;
+    font-weight: 500;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .alerts-title {
+        font-size: 28px;
+    }
+
+    .mailbox-image {
+        width: 250px;
+    }
+
+    .empty-state-text {
+        font-size: 17px;
+    }
+}
+
+@media (max-width: 480px) {
+    .alerts-header {
+        padding: 12px 15px;
+    }
+
+    .alerts-title {
+        font-size: 26px;
+    }
+
+    .help-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 20px;
+    }
+
+    .mailbox-image {
+        width: 220px;
+    }
+
+    .empty-state-text {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 360px) {
+    .alerts-title {
+        font-size: 24px;
+    }
+
+    .mailbox-image {
+        width: 200px;
+    }
+
+    .empty-state-text {
+        font-size: 15px;
+    }
+}

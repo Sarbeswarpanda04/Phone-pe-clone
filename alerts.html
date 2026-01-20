@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alerts - PhonePe</title>
+    <link rel="stylesheet" href="alerts.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="alerts-header">
+        <h1 class="alerts-title">Alerts</h1>
+        <div class="help-icon">
+            <span>?</span>
+        </div>
+    </header>
+
+    <!-- Empty State Content -->
+    <section class="empty-state-section">
+        <div class="empty-state-container">
+            <div class="empty-state-image">
+                <img src="src/images/allcaught-up.png" alt="All caught up" class="mailbox-image">
+            </div>
+            <p class="empty-state-text">All caught up</p>
+        </div>
+    </section>
+
+    <!-- Bottom Navigation -->
+    <div id="bottom-navigation"></div>
+
+    <script>
+        // Load navigation
+        fetch('navigation.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('bottom-navigation').innerHTML = data;
+            });
+    </script>
+</body>
+
+</html>

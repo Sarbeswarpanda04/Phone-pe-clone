@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - PhonePe</title>
+    <link rel="stylesheet" href="payment.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="payment-header">
+        <button class="back-btn">←</button>
+        <h1 class="payment-title">Pay</h1>
+        <button class="help-btn">?</button>
+    </header>
+
+    <!-- Merchant Info -->
+    <section class="merchant-section">
+        <div class="merchant-card">
+            <div class="merchant-icon">
+                <span class="merchant-avatar">🏪</span>
+            </div>
+            <div class="merchant-details">
+                <h2 class="merchant-name" id="merchant-name">Merchant Name</h2>
+                <p class="upi-id" id="upi-id">UPI ID: Loading...</p>
+            </div>
+            <div class="verified-badge">
+                <span class="verified-icon">✓</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amount Section -->
+    <section class="amount-section">
+        <div class="amount-container">
+            <span class="rupee-symbol">₹</span>
+            <input type="number" class="amount-input" id="amount-input" placeholder="0" inputmode="decimal">
+        </div>
+        <p class="amount-label">Enter Amount</p>
+        
+        <!-- Quick Amount Buttons -->
+        <div class="quick-amounts">
+            <button class="quick-amount-btn" data-amount="100">+100</button>
+            <button class="quick-amount-btn" data-amount="200">+200</button>
+            <button class="quick-amount-btn" data-amount="500">+500</button>
+        </div>
+    </section>
+
+    <!-- Payment Method -->
+    <section class="payment-method-section">
+        <h3 class="section-title">Pay Using</h3>
+        <div class="payment-method-card">
+            <div class="payment-method-icon">🏦</div>
+            <div class="payment-method-details">
+                <p class="payment-method-name">State Bank... - 1041</p>
+                <p class="payment-method-type">UPI</p>
+            </div>
+            <button class="change-btn">Change</button>
+        </div>
+    </section>
+
+    <!-- Note Section -->
+    <section class="note-section">
+        <input type="text" class="note-input" id="note-input" placeholder="Add a note (optional)">
+    </section>
+
+    <!-- Pay Button -->
+    <div class="pay-button-container">
+        <button class="pay-btn" id="pay-btn">
+            <span class="lock-icon">🔒</span>
+            Pay Securely
+        </button>
+    </div>
+
+    <!-- Success Overlay -->
+    <div class="success-overlay" id="success-overlay" style="display: none;">
+        <div class="success-content">
+            <div class="success-icon">✓</div>
+            <h2 class="success-title">Payment Successful!</h2>
+            <p class="success-amount" id="success-amount">₹0</p>
+            <p class="success-to">Paid to <span id="success-merchant">Merchant</span></p>
+            <button class="done-btn" id="done-btn">Done</button>
+        </div>
+    </div>
+
+    <script src="payment.js"></script>
+</body>
+
+</html>
